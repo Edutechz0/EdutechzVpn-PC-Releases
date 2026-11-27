@@ -1,0 +1,10 @@
+{
+  "versionCode": 30,
+  "versionName": "1.2.10",
+  "minSupportedVersion": "1.0.0",
+  "title": "Edutechz VPN PC v1.2.10",
+  "changelog": "• Dedicated Public Releases Repo: Switched update checks and direct downloads to public Edutechz0/EdutechzVpn-PC-Releases while keeping source code private\n• Honest Update Error Reporting: Fixed UpdateManager so HTTP 404/403 or network failures surface the real error dialog instead of falsely claiming the app is Up To Date\n• Installer Cleanup & MSI Support: Cleaned up partial failed downloads and added msiexec fallback when launching .msi updates",
+  "downloadUrl": "https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.10/EdutechzVpn-1.2.10.exe",
+  "releasePageUrl": "https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/tag/v1.2.10",
+  "isForceUpdate": false
+}
