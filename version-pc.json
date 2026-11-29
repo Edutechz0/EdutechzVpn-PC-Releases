@@ -1,10 +1,10 @@
 {
-  "versionCode": 31,
-  "versionName": "1.2.11",
+  "versionCode": 33,
+  "versionName": "1.2.13",
   "minSupportedVersion": "1.0.0",
-  "title": "Edutechz VPN PC v1.2.11",
-  "changelog": "• Security & Vault Hardening: Encrypted configs.json and tamper-resistant security_state.dat via Windows DPAPI + AES-256-GCM; eliminated CLI secret leaks via go-ssh-proxy -config-stdin; added metered/anti-debugger security lock enforcement\n• Windows Kill Switch & DNS Leak Overhaul: Fixed WFP complement CIDR blocking, enforced strict single TUN DNS without forced 8.8.8.8 failover, blocked physical adapter port-53 leaks, and added locale-independent IPv6 rule checks\n• Engine, Proxy & Diagnostics Reliability: Fixed LocalHttpProxy threadpool starvation & ShareNet HTTP 407 Basic auth, added 20s live quota checkpoints, serialized reconnect/disconnect races, and upgraded Network Tools & Response Checker\n• Automated Verification Suite: Added comprehensive Go and Kotlin JVM test suites verifying cryptography, routing math, proxy auth, config generators, and updater flows",
-  "downloadUrl": "https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.11/EdutechzVpn-1.2.11.exe",
-  "releasePageUrl": "https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/tag/v1.2.11",
+  "title": "Edutechz VPN PC v1.2.13",
+  "changelog": "• Native OpenVPN 2.6.23 Support: Bundled signed OpenVPN 2.6.23 (OpenSSL 3.6.5) with Windows Wintun driver, --block-outside-dns leak protection, HTTP proxy chaining, ovpn:// URI & .ovpn file import/export, Watchdog, and directive sanitization\n• Click-to-Import & Associations: Double-click .evpn files or click evpn:// links in Telegram/browsers to import directly into the running instance\n• Auto-Connect & Tray Startup: Added Auto-Connect on Startup and Start Minimized to System Tray options\n• Server Subscriptions: Added encrypted subscription URL manager supporting Base64/plain multi-URI feeds, JSON, WireGuard, OpenVPN, usage/expiry headers, and 6h background auto-sync\n• Split Tunneling & AdBlock: Added Xray geosite:category-ads-all ad/tracker blocking, custom blocked domains, and direct domain/IP/CIDR bypass across Xray, OpenVPN, LocalHttpProxy, WinINet, and Wintun/Kill Switch\n• QR Code Import & Export: Share profiles as Standard URI or .evpn QR codes (Copy Image / Save PNG) and scan QR codes from Clipboard screenshots, image files, or screen",
+  "downloadUrl": "https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.13/EdutechzVpn-1.2.13.exe",
+  "releasePageUrl": "https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/tag/v1.2.13",
   "isForceUpdate": false
 }

@@ -10,13 +10,15 @@ A modern, high-performance, enterprise-grade Windows desktop VPN client built wi
 
 ---
 
-## 📥 Downloads (Latest Release v1.2.11)
+## 📥 Downloads (Latest Release v1.2.13)
 
 | Package Format | Description | Download Link |
 |---|---|---|
-| **Windows Setup (`.exe`)** | **Recommended** — Full graphical installer with desktop & start menu shortcuts | [⬇️ Download `EdutechzVpn-1.2.11.exe`](https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.11/EdutechzVpn-1.2.11.exe) |
-| **Windows MSI (`.msi`)** | Enterprise / silent deployment Windows Installer package | [⬇️ Download `EdutechzVpn-1.2.11.msi`](https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.11/EdutechzVpn-1.2.11.msi) |
-| **Portable ZIP (`.zip`)** | Zero-installation standalone package (extract & run anywhere) | [⬇️ Download `EdutechzVpn-1.2.11-portable.zip`](https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.11/EdutechzVpn-1.2.11-portable.zip) |
+| **Windows Setup (`.exe`)** | **Recommended** — Full graphical installer with desktop & start menu shortcuts | [⬇️ Download `EdutechzVpn-1.2.13.exe`](https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.13/EdutechzVpn-1.2.13.exe) |
+| **Windows MSI (`.msi`)** | Enterprise / silent deployment Windows Installer package | [⬇️ Download `EdutechzVpn-1.2.13.msi`](https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.13/EdutechzVpn-1.2.13.msi) |
+| **Portable ZIP (`.zip`)** | Zero-installation standalone package (extract & run anywhere) | [⬇️ Download `EdutechzVpn-1.2.13-portable.zip`](https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.13/EdutechzVpn-1.2.13-portable.zip) |
+
+> **Windows SmartScreen Notice:** Because open community releases are not EV code-signed yet, Windows Defender SmartScreen may display *"Windows protected your PC"* on first launch. Click **More info → Run anyway**, and verify the SHA-256 checksum on the GitHub release page if desired.
 
 ---
 
@@ -31,7 +33,10 @@ Whether bypassing deep packet inspection (DPI) with **VLESS Reality**, punching 
 - **Universal Configuration Vault (`.evpn`)**: Military-grade AES-256-GCM encrypted profiles protected with PBKDF2-HMAC-SHA256 (RFC 2898 standard).
 - **Hardware ID (HWID) Lockdown**: Cryptographic hardware binding prevents unauthorized redistribution of private profiles.
 - **Expiry & Quotas Engine**: Supports calendar expiration, active tunnel countdowns, launch limits, data quotas, and burn-after-use single-session profiles.
-- **ShareNet / Hotspot Tethering**: Built-in HTTP proxy bridge (`0.0.0.0:10809`) shares VPN connectivity with phones, consoles, and other PCs on your local Wi-Fi or hotspot.
+- **ShareNet / Hotspot Tethering**: Built-in HTTP proxy bridge (`0.0.0.0:10809`) with optional Basic auth shares VPN connectivity with phones, consoles, and other PCs on your local Wi-Fi or hotspot.
+- **Server Subscriptions & QR Sync**: Encrypted subscription URL manager with auto-sync, plus QR Code export and instant QR scanning from clipboard screenshots, image files, or screen.
+- **Split Tunneling & AdBlock**: Direct bypass rules for custom domains/IPs/CIDRs and built-in ad/tracker blocking (`geosite:category-ads-all`).
+- **Seamless Desktop Integration**: One-click `.evpn` file and `evpn://` URI associations, Auto-Connect on Startup, and Start Minimized to System Tray.
 - **Real-Time Traffic Stream**: Live upload/download gauges, ping latency testing, and live engine log terminal.
 
 ---
@@ -50,8 +55,8 @@ EdutechzVpn features comprehensive support for all major modern tunneling protoc
 | **Trojan** | `trojan://` | Unidentifiable HTTPS-mimicking proxy with WebSocket and gRPC support. |
 | **Shadowsocks** | `ss://` | Modern AEAD ciphers (`2022-blake3-aes-128-gcm`, `chacha20-poly1305`, `aes-256-gcm`). |
 | **Hysteria 2** | `hysteria2://`, `hy2://` | High-performance UDP tunnel based on customized QUIC, built to overcome extreme packet loss. |
-| **WireGuard** | `wireguard://`, `wg://` | Fast, state-of-the-art cryptographic tunnel with kernel Wintun adapter. |
-| **OpenVPN** | `ovpn://`, `.ovpn` files | Traditional OpenVPN client with TCP/UDP and custom routes. |
+| **WireGuard** | `wireguard://`, `wg://` | Fast, state-of-the-art cryptographic tunnel via Xray WireGuard outbound + Wintun adapter. |
+| **OpenVPN** | `ovpn://`, `.ovpn` files | Native OpenVPN 2.6.23 client on Windows using Wintun kernel adapter, `--block-outside-dns`, HTTP proxy chaining, and auto-sanitized profiles. |
 
 ---
 
@@ -79,6 +84,7 @@ EdutechzVpn-PC/
 │   ├── masterdns-client.exe        # MasterDNS protocol tunnel client
 │   ├── dnstt-client.exe            # DNSTT SlowDNS tunnel client
 │   ├── hysteria.exe                # Hysteria 2 QUIC tunnel engine
+│   ├── openvpn.exe                 # OpenVPN 2.6.23 engine (+ OpenSSL 3 & Wintun support)
 │   ├── geoip.dat                   # GeoIP routing rules database
 │   └── geosite.dat                 # GeoSite domain categorization database
 ├── desktop/
