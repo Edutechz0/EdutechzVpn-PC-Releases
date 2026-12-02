@@ -1,10 +1,10 @@
 {
-  "versionCode": 33,
-  "versionName": "1.2.13",
+  "versionCode": 34,
+  "versionName": "1.2.14",
   "minSupportedVersion": "1.0.0",
-  "title": "Edutechz VPN PC v1.2.13",
-  "changelog": "• Native OpenVPN 2.6.23 Support: Bundled signed OpenVPN 2.6.23 (OpenSSL 3.6.5) with Windows Wintun driver, --block-outside-dns leak protection, HTTP proxy chaining, ovpn:// URI & .ovpn file import/export, Watchdog, and directive sanitization\n• Click-to-Import & Associations: Double-click .evpn files or click evpn:// links in Telegram/browsers to import directly into the running instance\n• Auto-Connect & Tray Startup: Added Auto-Connect on Startup and Start Minimized to System Tray options\n• Server Subscriptions: Added encrypted subscription URL manager supporting Base64/plain multi-URI feeds, JSON, WireGuard, OpenVPN, usage/expiry headers, and 6h background auto-sync\n• Split Tunneling & AdBlock: Added Xray geosite:category-ads-all ad/tracker blocking, custom blocked domains, and direct domain/IP/CIDR bypass across Xray, OpenVPN, LocalHttpProxy, WinINet, and Wintun/Kill Switch\n• QR Code Import & Export: Share profiles as Standard URI or .evpn QR codes (Copy Image / Save PNG) and scan QR codes from Clipboard screenshots, image files, or screen",
-  "downloadUrl": "https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.13/EdutechzVpn-1.2.13.exe",
-  "releasePageUrl": "https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/tag/v1.2.13",
+  "title": "Edutechz VPN PC v1.2.14",
+  "changelog": "• Upgraded Xray-core 26.11.9 & TLS Security: Migrated Xray TLS verification to pinnedPeerCertSha256 (pcs) and verifyPeerCertByName (vcn), removed legacy allowInsecure toggles for Xray while keeping Hysteria2 insecure scoped cleanly, added Auto-Pinning fallback, FakeDNS, UDP/TLS Noise Injection, WireGuard Reserved/MTU, and configurable Observatory multi-URL fallback\n• GoSSH Engine v2 Parity: Added -dialhost separation (preserving domain [host]/[host_port]/[sni] for CDN/Cloudflare payloads to prevent 403/1003 errors), pipelined HTTP 409->101 response draining over a shared reader, preferred -dns priority resolver, and bounded UDPGW worker pool\n• Dynamic Port Allocation & Export Isolation: Added PortAllocator across local SOCKS5/SSH clusters/MasterDNS/SlowDNS bridges, live effective SOCKS port tracking across Watchdog/Tools/ShareNet, defensive config copies & EVP3 detection on .evpn imports/exports\n• Core Reliability Fixes: Prevented maxConnections double-charging on Watchdog reconnects, synchronized incremental quota deltas, preserved literal '+' in Base64 URIs, YAML-quoted Hysteria2 configs, and fixed IPv6 proxy parsing in Response Checker & LocalHttpProxy",
+  "downloadUrl": "https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.14/EdutechzVpn-1.2.14.exe",
+  "releasePageUrl": "https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/tag/v1.2.14",
   "isForceUpdate": false
 }

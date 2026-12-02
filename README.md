@@ -10,13 +10,13 @@ A modern, high-performance, enterprise-grade Windows desktop VPN client built wi
 
 ---
 
-## 📥 Downloads (Latest Release v1.2.13)
+## 📥 Downloads (Latest Release v1.2.14)
 
 | Package Format | Description | Download Link |
 |---|---|---|
-| **Windows Setup (`.exe`)** | **Recommended** — Full graphical installer with desktop & start menu shortcuts | [⬇️ Download `EdutechzVpn-1.2.13.exe`](https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.13/EdutechzVpn-1.2.13.exe) |
-| **Windows MSI (`.msi`)** | Enterprise / silent deployment Windows Installer package | [⬇️ Download `EdutechzVpn-1.2.13.msi`](https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.13/EdutechzVpn-1.2.13.msi) |
-| **Portable ZIP (`.zip`)** | Zero-installation standalone package (extract & run anywhere) | [⬇️ Download `EdutechzVpn-1.2.13-portable.zip`](https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.13/EdutechzVpn-1.2.13-portable.zip) |
+| **Windows Setup (`.exe`)** | **Recommended** — Full graphical installer with desktop & start menu shortcuts | [⬇️ Download `EdutechzVpn-1.2.14.exe`](https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.14/EdutechzVpn-1.2.14.exe) |
+| **Windows MSI (`.msi`)** | Enterprise / silent deployment Windows Installer package | [⬇️ Download `EdutechzVpn-1.2.14.msi`](https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.14/EdutechzVpn-1.2.14.msi) |
+| **Portable ZIP (`.zip`)** | Zero-installation standalone package (extract & run anywhere) | [⬇️ Download `EdutechzVpn-1.2.14-portable.zip`](https://github.com/Edutechz0/EdutechzVpn-PC-Releases/releases/download/v1.2.14/EdutechzVpn-1.2.14-portable.zip) |
 
 > **Windows SmartScreen Notice:** Because open community releases are not EV code-signed yet, Windows Defender SmartScreen may display *"Windows protected your PC"* on first launch. Click **More info → Run anyway**, and verify the SHA-256 checksum on the GitHub release page if desired.
 
@@ -78,7 +78,7 @@ EdutechzVpn includes an advanced multi-server load balancing engine that bundles
 EdutechzVpn-PC/
 ├── bin/                             # Embedded Windows native binaries
 │   ├── go-ssh-proxy.exe            # Go SSH custom payload & injector engine
-│   ├── xray.exe                    # Xray-core (v26.3.27)
+│   ├── xray.exe                    # Xray-core (v26.11.9)
 │   ├── tun2socks.exe               # High-performance Wintun TUN-to-SOCKS5 bridge
 │   ├── wintun.dll                  # Official WireGuard Wintun kernel driver
 │   ├── masterdns-client.exe        # MasterDNS protocol tunnel client
